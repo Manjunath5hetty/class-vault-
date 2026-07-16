@@ -1,0 +1,3060 @@
+{
+  "version": "1.0.0",
+  "producer": "Java AppCAT CLI",
+  "metadata": {
+    "analysisStartTime": "2025-10-16T05:14:10.334335Z",
+    "analysisEndTime": "2025-10-16T05:17:07.0492103Z",
+    "privacyMode": "Protected",
+    "privacyModeHelpUrl": "https://aka.ms/appcat-privacy-mode",
+    "targetIds": [
+      "azure-aks",
+      "azure-appservice",
+      "azure-container-apps"
+    ],
+    "targetDisplayNames": [
+      "Azure Kubernetes Service",
+      "Azure App Service",
+      "Azure Container Apps"
+    ],
+    "capabilities": [],
+    "os": [],
+    "id": "20251016104410",
+    "name": "Report_20251016104410",
+    "status": "completed",
+    "domains": [
+      "cloud-readiness",
+      "java-upgrade"
+    ],
+    "mode": "issue-only"
+  },
+  "summary": {
+    "totalProjects": 1,
+    "totalIssues": 37,
+    "totalIncidents": 159,
+    "totalEffort": 129,
+    "charts": {
+      "severity": {
+        "mandatory": 16,
+        "optional": 3,
+        "potential": 57,
+        "information": 83
+      },
+      "category": {
+        "auth-migration": 1,
+        "containerization": 1,
+        "database-migration": 6,
+        "framework-upgrade": 13,
+        "local-credential": 8,
+        "local-resource-access": 3,
+        "remote-communication": 1,
+        "spring-migration": 6
+      }
+    },
+    "security": {}
+  },
+  "projects": [
+    {
+      "path": ".",
+      "issues": 37,
+      "storyPoints": 129,
+      "properties": {
+        "appName": "class-vault",
+        "jdkVersion": "21",
+        "frameworks": [
+          "Spring Boot",
+          "Spring"
+        ],
+        "languages": [
+          "Java",
+          "JavaScript"
+        ],
+        "tools": [
+          "Maven"
+        ]
+      },
+      "incidents": [
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "973862b8-b345-4a57-862a-953608972812",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 138,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "bf0037dc-5032-4ca5-9a32-701a1b96432b",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 53,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "f05ddad1-d9b4-4a5a-8d28-c7b36a39752a",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "118f42bb-2d5c-44ba-98fb-f0a24b8319db",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 145,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "d8352c39-877d-400e-b03c-0614c6896cbc",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "3dd6b525-77bc-4e7e-9483-8b6a652eabd3",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 42,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "0ec1b2cd-5f2b-491f-b3bb-93bc4b8da2dc",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 57,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-spring-boot-version-01000",
+          "incidentId": "43ec2e32-8490-46db-9a5b-77f61d4f5cef",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 38,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 5,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 5,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-port-01000",
+          "incidentId": "fa4ea99b-8f67-4c9f-bfc0-6301da153f8d",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 23,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-port-01000",
+          "incidentId": "62c9fe85-5459-4ab6-b3c6-a1d99ca47ea9",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 47,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-port-01000",
+          "incidentId": "7aff4572-ca73-4b00-b2ea-86394059b25b",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 23,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-restricted-config-01000",
+          "incidentId": "f14cb0d3-2827-4e59-9ceb-55039f9d4389",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 23,
+          "column": 0,
+          "targets": {
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-restricted-config-01000",
+          "incidentId": "b383b785-2389-4002-9a79-a5258db919c0",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 23,
+          "column": 0,
+          "targets": {
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-boot-to-azure-restricted-config-01000",
+          "incidentId": "7c7658a5-6843-45fa-bdf2-21b2c0ce150c",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 47,
+          "column": 0,
+          "targets": {
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "database-reliability-01000",
+          "incidentId": "3734f6cb-6ead-41a3-aecb-5efc9d04bcb0",
+          "location": "",
+          "locationKind": "",
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "a3d19b09-96ed-4436-9e87-398f7b7f4e04",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "07d6d9c5-66db-4e71-be8b-defaae36c593",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "440e5787-23d3-42f8-bca4-b6fcb95a0eb6",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 11,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "873a5fdf-45f6-4810-a6cb-e7481fe589c0",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 62,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "bef63188-a892-4262-a8a8-15443665dfe7",
+          "location": "src/main/resources/application.yml",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "ffb2c62c-c836-48f7-95b6-a224774125da",
+          "location": "src/main/resources/application.yml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "eb65a668-2a9d-48bc-b9e2-9357355e96f3",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "line": 4,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-password-01000",
+          "incidentId": "6bae188b-d8f8-4138-a1fe-4cd58a6f7468",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "auth-02000",
+          "incidentId": "e3e029d5-5df2-4098-9b00-a39abb7abdc1",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 38,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 1,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-database-mysql-01000",
+          "incidentId": "91946beb-f159-49c2-b088-5d2dfe47907c",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-database-mysql-01000",
+          "incidentId": "b1a23122-2eb5-41d2-8532-bd5c50cbdf3e",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-database-mysql-01000",
+          "incidentId": "8ddc525c-7a1a-4f94-a83e-cba4eef08075",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-database-mysql-01000",
+          "incidentId": "5a73a271-0e3c-4588-b420-eaaa459f426b",
+          "location": "src/main/resources/application.yml",
+          "locationKind": "File",
+          "line": 6,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "azure-database-mysql-01000",
+          "incidentId": "71c729c7-def8-4d17-9ac6-865e0fd029f7",
+          "location": "",
+          "locationKind": "",
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "potential"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "potential"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "f25fa148-2827-42aa-b89e-4c5e547de436",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 57,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "677d2f11-3dcf-4240-9fc1-ea8e276f099b",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "76a48a29-4243-47f3-8d0b-eb28d70494c9",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 38,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "10aeef2d-a717-4eb9-9440-185462c2901e",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "spring-framework-version-01000",
+          "incidentId": "ab6e940d-3556-4c93-a94b-458c3d905ed2",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 145,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=azure/springboot"
+          ]
+        },
+        {
+          "ruleId": "localhost-jdbc-00002",
+          "incidentId": "bd47d327-0d7b-4aec-87c4-6fb29e96bf12",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 7,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 7,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 7,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "localhost-jdbc-00002",
+          "incidentId": "728b61be-c35e-4006-a120-56e776cf2ba2",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 7,
+              "severity": "mandatory"
+            },
+            "azure-appservice": {
+              "effort": 7,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 7,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "localhost-00004",
+          "incidentId": "89780b50-8eba-4af8-8797-4ba6d7cf0623",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 7,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 7,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 7,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "hardcoded-urls-00001",
+          "incidentId": "a5369787-b153-45b6-9db9-2069f0bae1b8",
+          "location": "src/main/java/com/classvault/config/GoogleDriveConfig.java",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "targets": {
+            "azure-aks": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-appservice": {
+              "effort": 3,
+              "severity": "optional"
+            },
+            "azure-container-apps": {
+              "effort": 3,
+              "severity": "optional"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "dockerfile-00000",
+          "incidentId": "c66cfa9d-7d58-4a5e-9070-706746c0b6ee",
+          "location": "",
+          "locationKind": "",
+          "targets": {
+            "azure-aks": {
+              "effort": 1,
+              "severity": "mandatory"
+            },
+            "azure-container-apps": {
+              "effort": 1,
+              "severity": "mandatory"
+            }
+          },
+          "labels": [
+            "type=violation",
+            "ruleset=cloud-readiness"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "3f8271b9-48ad-4fbd-859a-71bd47898ce8",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "c7ca512a-4a1d-4cc9-ab20-68c2295be4e1",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "aef5b146-eb0f-4784-b6f4-53a70a5b4bb5",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "0e37b4ac-e1e6-4d10-8fb0-16553ee0f81d",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-properties-file",
+          "incidentId": "944382ea-bb61-4bf7-9a8b-4d857ff317cb",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "97aaee48-3a76-4dd5-ba5a-47d4d204aa42",
+          "location": "src/main/java/com/classvault/ClassVaultApplication.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "743010fa-5575-4422-bbe3-c2383483d5cc",
+          "location": "src/main/java/com/classvault/config/DataInitializer.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "1c101108-9cf9-4cf1-b1b3-49ddf0579ac2",
+          "location": "src/main/java/com/classvault/config/DataLoader.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "875dd16d-d5ff-4dd8-813c-40790ae402c5",
+          "location": "src/main/java/com/classvault/config/DatabaseConfig.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "ad83d7ba-b326-47ba-be71-162068d9c2a2",
+          "location": "src/main/java/com/classvault/config/GoogleDriveConfig.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "cc7c0f20-a509-458e-9657-8c5bb51b4f34",
+          "location": "src/main/java/com/classvault/config/SecurityConfig.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "4cb7b11f-5d49-4060-8db2-f664d4bcd9e8",
+          "location": "src/main/java/com/classvault/config/WebConfig.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "bcbc09da-77d1-4dbc-a0ad-7b0924694667",
+          "location": "src/main/java/com/classvault/controller/AdminController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "a378d799-ce7f-463f-9224-d3fee8d04050",
+          "location": "src/main/java/com/classvault/controller/AuthController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "170ae886-90fb-4a5a-9375-820846293650",
+          "location": "src/main/java/com/classvault/controller/CustomErrorController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "9e1404e6-7ee3-481b-8e5a-8c75ef4df597",
+          "location": "src/main/java/com/classvault/controller/DashboardController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "521faefb-c48b-4574-bbaa-04e67c274aed",
+          "location": "src/main/java/com/classvault/controller/FacultyController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "76c02547-cdfc-4760-b932-79bd2faf5371",
+          "location": "src/main/java/com/classvault/controller/HODController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "29af4f6e-a5bc-4b2c-8b44-9563dda1172a",
+          "location": "src/main/java/com/classvault/controller/StudentController.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "030f03c7-595f-4f41-92d4-51a652cd1ca5",
+          "location": "src/main/java/com/classvault/dto/LoginRequest.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "d2ebde11-dd91-4e08-bed8-8846cabc246e",
+          "location": "src/main/java/com/classvault/dto/MarksDTO.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "c474f8a4-1664-47ae-9a66-80712e8e7900",
+          "location": "src/main/java/com/classvault/dto/StudentDTO.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "a3efbd6f-219a-43a6-be2a-bc4d120beed1",
+          "location": "src/main/java/com/classvault/dto/UserRegistrationDTO.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "df02bc3f-a790-4836-84dc-19c689e0d63b",
+          "location": "src/main/java/com/classvault/entity/Admin.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "932c7554-4c93-4145-9989-b51d9909c458",
+          "location": "src/main/java/com/classvault/entity/Attendance.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "6c8ac361-4f15-4788-9c11-2d6df4619c81",
+          "location": "src/main/java/com/classvault/entity/CoCurricular.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "1a7c16bc-38a2-46ac-b0f8-a206af1be781",
+          "location": "src/main/java/com/classvault/entity/Faculty.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "87fe4821-1cd1-44d7-a6c8-341ca6eb20d6",
+          "location": "src/main/java/com/classvault/entity/HOD.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "59ce04e5-d639-4f24-99c0-9f7a0188dbdf",
+          "location": "src/main/java/com/classvault/entity/Marks.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "01b89234-1217-47b7-bfa4-5c347d46711d",
+          "location": "src/main/java/com/classvault/entity/Student.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "7d3ed344-4a09-4c11-b271-ee3e7f4dc3d0",
+          "location": "src/main/java/com/classvault/entity/User.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "2ccfc741-2583-4999-aaf0-9efc9a882ef7",
+          "location": "src/main/java/com/classvault/entity/UserRole.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "4065e54e-cd67-4024-82fc-137f1acde666",
+          "location": "src/main/java/com/classvault/repository/AdminRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "231732f3-146f-4351-970c-795ddd783ab2",
+          "location": "src/main/java/com/classvault/repository/AttendanceRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "6b09ef00-1525-475e-b8bb-fb679b83ca42",
+          "location": "src/main/java/com/classvault/repository/CoCurricularRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "5a655d8e-a817-4d8b-a897-356e5d9734c0",
+          "location": "src/main/java/com/classvault/repository/FacultyRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "0c14b3ea-8aee-4a88-b333-f009104a4325",
+          "location": "src/main/java/com/classvault/repository/HODRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "2b4cd349-d621-490c-8f55-950be45f7b8c",
+          "location": "src/main/java/com/classvault/repository/MarksRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "1587f7a7-b97b-4aaa-a382-ac8e174c2dee",
+          "location": "src/main/java/com/classvault/repository/StudentRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "b49b22ae-28ad-4776-aaa5-c4599b6479ca",
+          "location": "src/main/java/com/classvault/repository/UserRepository.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "3ff12027-3b0e-47a8-9ceb-005c5f0c82b2",
+          "location": "src/main/java/com/classvault/service/AdminService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "f8c2dd79-81f2-4456-ad8b-b9d6ac5dae48",
+          "location": "src/main/java/com/classvault/service/AttendanceService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "4a007538-72c3-4d61-81bd-ea06c47516a5",
+          "location": "src/main/java/com/classvault/service/CoCurricularService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "6d6b96f7-dec9-4ec0-9b32-a3564a8f7337",
+          "location": "src/main/java/com/classvault/service/CustomUserDetailsService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "06ed56ea-317e-4d56-869d-3e7b37d8fdf5",
+          "location": "src/main/java/com/classvault/service/FacultyService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "d9bb76fb-86f0-4561-b596-f6e467fc1926",
+          "location": "src/main/java/com/classvault/service/GoogleDriveService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "77756092-0868-4551-96a7-8d9dd2d609cc",
+          "location": "src/main/java/com/classvault/service/HODService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "0681f67a-63f4-48dc-9e4d-f6772caea96a",
+          "location": "src/main/java/com/classvault/service/MarksService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "028995a5-cd13-49f4-b581-f4be83cc2f77",
+          "location": "src/main/java/com/classvault/service/StudentService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "29ad0a4f-2de1-4ef8-bf40-e866295688f4",
+          "location": "src/main/java/com/classvault/service/UserService.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-java-files",
+          "incidentId": "805bc452-0305-4f41-a9db-565c2e2e13d3",
+          "location": "src/test/java/com/classvault/ClassVaultApplicationTests.java",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "discover-maven-xml",
+          "incidentId": "ba8cdaff-8c74-4bf8-86dc-9fe3e96d3e6e",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=discovery-rules"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "3a51401d-4a2c-4a8f-820a-c513ff22b792",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "f7c1168a-1100-45e8-8a78-3bfb4a10b995",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "13773257-36f7-45f2-886c-379627d56b01",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "a6de85b5-e277-48f6-b6d2-3ecc09490bbf",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 53,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "1edd1a72-d440-402f-929d-657d680844cb",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 54,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "4da8c10f-00cc-414b-b7e5-0a59414f2b22",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 55,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "d69e8528-78d2-42be-a6a0-a02174651cf1",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 56,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "df354943-7196-4fe4-a364-9ae497406398",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 57,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "6c36da3d-c8db-4c73-b63b-9a4188e3d898",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "36dc954f-1c51-4cc3-8e49-4be16c1f9998",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "2a66ae39-10dd-498d-9ca1-7d552edd88f8",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "f6418e6c-bfa5-4c4a-86a7-b3dde4d5b079",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "cc90a16b-d542-4792-89e6-f12feb0374af",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "cea80ace-5fad-4168-aaf6-4c0308a5459b",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 11,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "4145b938-5f6a-4f91-a2d4-4f9c615cd7d5",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 24,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "b5ed2c75-1a90-43d9-9373-8c362a7f5e99",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 25,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "0318e7a7-5de9-4d42-bb13-67e955e72804",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 26,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "82aeefcf-2dd0-46c2-8bf5-0ad534d5a4a4",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 27,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "43fe8dfa-32ed-4a18-8783-50ebcc0cfb81",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "line": 28,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "bc8647bb-7984-4223-838a-2793b943ded1",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "line": 1,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "fad1cf31-e366-4669-aef5-1d1df59d1536",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "line": 2,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "cffe6459-f3fb-4285-9dc0-4b94ba5d4e4c",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "line": 3,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "db151426-3dd3-43b8-8bde-92158304a44f",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "line": 4,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "91984e1c-bde3-457e-8341-88b37081f61b",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "line": 2,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "fcc909f3-90ba-48c3-8f8c-05fdb79867fd",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "line": 3,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "93f6b0ad-4ad0-428a-b68b-cc52e418485d",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "line": 4,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0300",
+          "incidentId": "65d629de-8934-4183-8070-25865326171d",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0400",
+          "incidentId": "113201c4-948e-4f00-a693-6042c2173deb",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "line": 38,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "3rd-party-spring-03001",
+          "incidentId": "63f077c9-fc5a-439b-b0be-f26f3141044f",
+          "location": "src/main/java/com/classvault/ClassVaultApplication.java",
+          "locationKind": "File",
+          "line": 6,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "security-03600",
+          "incidentId": "7b1240b6-45c6-4058-b2ba-89a280e9ba67",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 38,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "e37aa065-4c54-405f-a303-9b9dcbb3e9b3",
+          "location": "src/main/java/com/classvault/entity/Admin.java",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "d423c5b2-4c32-4a5d-9abc-c7a102fa6e79",
+          "location": "src/main/java/com/classvault/entity/Attendance.java",
+          "locationKind": "File",
+          "line": 7,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "0cf30baa-4fba-4bf8-83c2-392d33a664ff",
+          "location": "src/main/java/com/classvault/entity/CoCurricular.java",
+          "locationKind": "File",
+          "line": 7,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "daace3df-2381-4638-9f8b-3844a71f9f23",
+          "location": "src/main/java/com/classvault/entity/Faculty.java",
+          "locationKind": "File",
+          "line": 6,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "43c466e6-1605-4921-a7a0-37aad69eb2ca",
+          "location": "src/main/java/com/classvault/entity/HOD.java",
+          "locationKind": "File",
+          "line": 5,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "bc380ea3-a7f4-4e91-9b35-cf389dbed42a",
+          "location": "src/main/java/com/classvault/entity/Marks.java",
+          "locationKind": "File",
+          "line": 7,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "ab49ce45-d267-4c4a-8e53-ac7a11f75cec",
+          "location": "src/main/java/com/classvault/entity/Student.java",
+          "locationKind": "File",
+          "line": 9,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "0bb4662b-a9ae-462f-81ce-c7f63bccfc86",
+          "location": "src/main/java/com/classvault/entity/User.java",
+          "locationKind": "File",
+          "line": 7,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "9fac1e9e-1e09-4f87-8320-844009f53a3c",
+          "location": "src/main/java/com/classvault/entity/Admin.java",
+          "locationKind": "File",
+          "line": 6,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "551cc72b-0de9-43a8-b974-124e19215ee2",
+          "location": "src/main/java/com/classvault/entity/Attendance.java",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "d4293f3a-cbc8-4196-a03d-6c51bb0a688f",
+          "location": "src/main/java/com/classvault/entity/CoCurricular.java",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "0fce1ac9-55c9-4450-b3b5-baf1fcfb692a",
+          "location": "src/main/java/com/classvault/entity/Faculty.java",
+          "locationKind": "File",
+          "line": 7,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "cdb3bdae-edcc-4bde-953b-d2b118c59981",
+          "location": "src/main/java/com/classvault/entity/HOD.java",
+          "locationKind": "File",
+          "line": 6,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "34efe81f-4e46-4a1e-8c9d-7ed8d1ad6f0d",
+          "location": "src/main/java/com/classvault/entity/Marks.java",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "40eb50e4-a295-4e3c-9feb-d6dd25613d44",
+          "location": "src/main/java/com/classvault/entity/Student.java",
+          "locationKind": "File",
+          "line": 10,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-01200",
+          "incidentId": "a7395b9a-cf25-40c3-a590-5bd5cd28a352",
+          "location": "src/main/java/com/classvault/entity/User.java",
+          "locationKind": "File",
+          "line": 8,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-mvc-01200",
+          "incidentId": "0fecbf7a-37a5-4e1d-91f0-b01cc02c2e40",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-3rd-party-spring-03001-1",
+          "incidentId": "6c3fa18b-57bb-4e7d-846a-c8322c2ce54e",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0500",
+          "incidentId": "37c74270-7705-4eb1-8373-42534ffe514d",
+          "location": "src/main/java/com/classvault/config/DatabaseConfig.java",
+          "locationKind": "File",
+          "line": 16,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "database-03000",
+          "incidentId": "055294a5-d197-46e1-9938-9b4d784a52b7",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 34,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "embedded-framework-08400",
+          "incidentId": "d9cd82c6-5a22-47ac-932a-670b1e72f946",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-embedded-framework-08400",
+          "incidentId": "7322faaa-77a1-469f-bec2-c02c258a08db",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-technology-usage-0200",
+          "incidentId": "0b2c7ce8-8e20-4484-a15e-25ed368f6a62",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-technology-usage-0300",
+          "incidentId": "ec0bbc18-f344-45bc-a0ea-a5342aeeca17",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-3rd-party-spring-03001-2",
+          "incidentId": "be2113ac-a9d8-4704-b4e6-0a13de0f73f1",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "embedded-framework-08200",
+          "incidentId": "ac2514f8-2c36-490a-b1e1-cebfe29ce0a0",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "mvc-01220",
+          "incidentId": "c68712a0-494f-4659-a501-856acf7a1ba5",
+          "location": "pom.xml",
+          "locationKind": "File",
+          "line": 30,
+          "column": 0,
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-security-01100",
+          "incidentId": "21571ae9-2267-4165-b142-fef6fe466aeb",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "non-xml-technology-usage-20000",
+          "incidentId": "0101165b-a2ff-4328-b9eb-a624ba8dbbfe",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-embedded-framework-08200",
+          "incidentId": "0e31566e-761c-4b13-8203-754d1de2a2f7",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-database-03100",
+          "incidentId": "465cf4a7-0b62-43c2-9e32-401b36799d81",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "technology-usage-3rd-party-spring-03001-0",
+          "incidentId": "f585077e-5cf7-46d2-bc9e-f6999a62c506",
+          "location": "",
+          "locationKind": "",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "8b5f375c-2481-4620-9004-84cfefccda74",
+          "location": "src/main/resources/application-dev.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "220b5e42-10c8-4164-ad40-8809f5ad1ff1",
+          "location": "src/main/resources/application-prod.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "12bfa28b-358f-43ae-a45e-f8990f891766",
+          "location": "src/main/resources/application.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "84155895-952e-4bc3-81c6-1e6ac728943b",
+          "location": "src/main/resources/application.yml",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "54436eaa-33f5-4edc-89b6-3a116eaee0a3",
+          "location": "src/test/resources/application-test.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        },
+        {
+          "ruleId": "configuration-management-0200",
+          "incidentId": "82cd55d2-3540-4b50-a5dc-12bb630da5d4",
+          "location": "src/test/resources/application.properties",
+          "locationKind": "File",
+          "labels": [
+            "type=insight",
+            "ruleset=technology-usage"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "3rd-party-spring-03001": {
+      "id": "3rd-party-spring-03001",
+      "description": "",
+      "title": "Embedded framework - Spring Boot",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Boot Component Scan",
+        "tag=Spring Boot Configuration",
+        "tag=Spring Boot Auto-configuration"
+      ]
+    },
+    "auth-02000": {
+      "id": "auth-02000",
+      "description": "The application embeds a Spring Security library. Ensure that the application is configured to access the identity provider.\n\n Consider using Azure Active Directory as an identity provider.",
+      "title": "Embedded framework - Spring Security",
+      "severity": "potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-app-service#identity-providers",
+          "title": "Spring Security-related dependencies found in the project"
+        },
+        {
+          "url": "https://docs.microsoft.com/azure/active-directory/external-identities/azure-ad-account",
+          "title": "Azure Active Directory (Azure AD) identity provider for External Identities"
+        },
+        {
+          "url": "https://docs.spring.io/spring-security/reference/index.html",
+          "title": "Spring Security"
+        },
+        {
+          "url": "https://auth0.com/docs/quickstart/backend/java-spring-security5/01-authorization",
+          "title": "Spring Boot API: Authorization"
+        }
+      ],
+      "labels": [
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "source",
+        "domain=cloud-readiness",
+        "category=auth-migration",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "azure-database-mysql-01000": {
+      "id": "azure-database-mysql-01000",
+      "description": "To migrate a Java application that uses a MySQL database to Azure, you can follow these recommendations:\n\n * Use a managed **Azure Database for MySQL**: For that create a managed MySQL database in Azure and choose the appropriate pricing tier based on your application's requirements for performance, storage, and availability.\n\n * **Migrate** the existing MySQL database: For that you can use the Azure Database Migration Service (DMS) to perform an online migration with minimal downtime.\n\n * Update the application's **database connection** details: Modify the Java application's configuration to point to the newly provisioned Azure Database for MySQL. Update the connection string, hostname, port, username, and password information accordingly.\n\n * Enable **monitoring and diagnostics**: Utilize Azure Monitor to gain insights into the performance and health of your Java application and the underlying MySQL database. Set up metrics, alerts, and log analytics to proactively identify and resolve issues.\n\n * Implement **security** measures: Apply security best practices to protect your Java application and the MySQL database. This includes implementing authentication and authorization mechanisms with passwordless connections and leveraging Microsoft Defender for Cloud for threat detection and vulnerability assessments.\n\n * **Backup** your data: Azure Database for MySQL provides automated backups by default. You can configure the retention period for backups based on your requirements. You can also enable geo-redundant backups, if needed, to enhance data durability and availability.",
+      "title": "MySQL database found",
+      "severity": "potential",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/mysql",
+          "title": "Azure Database for MySQL documentation"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/dms",
+          "title": "Azure Database Migration Service documentation"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/azure-monitor",
+          "title": "Azure Monitor documentation"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/defender-for-cloud",
+          "title": "Microsoft Defender for Cloud"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/mysql/single-server/concepts-backup",
+          "title": "Backup and restore in Azure Database for MySQL"
+        }
+      ],
+      "labels": [
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "source",
+        "domain=cloud-readiness",
+        "category=database-migration",
+        "database",
+        "mysql",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "azure-password-01000": {
+      "id": "azure-password-01000",
+      "description": "Using clear passwords in property files is a security risk, as they can be easily compromised if the files are accessed by unauthorized individuals. To enhance the security of your application, it is recommended to employ secure credential management practices.\n\n * **Azure Key Vault**: Utilize Azure Key Vault to securely store and manage your application's passwords and other sensitive credentials. Azure Key Vault provides a centralized and highly secure location for storing secrets, keys, and certificates.\n\n * **Passwordless connections**: You can provide an additional layer of security and convenience for accessing resources in Azure by eliminating the need for passwords. This way you can reduce the risk of password-related vulnerabilities, such as weak passwords or password theft.",
+      "title": "Password found in configuration file",
+      "severity": "potential",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/key-vault",
+          "title": "Azure Key Vault documentation"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/developer/intro/passwordless-overview",
+          "title": "Passwordless connections for Azure services"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-azure-container-apps#inventory-configuration-sources-and-secrets",
+          "title": "Password found in configuration file"
+        },
+        {
+          "url": "https://docs.microsoft.com/azure/developer/java/spring-framework/configure-spring-boot-starter-java-app-with-azure-key-vault",
+          "title": "Read a secret from Azure Key Vault in a Spring Boot application"
+        },
+        {
+          "url": "https://search.maven.org/artifact/com.azure.spring/azure-spring-boot-starter-keyvault-secrets",
+          "title": "Azure Spring Boot Starter for Azure Key Vault Secrets"
+        }
+      ],
+      "labels": [
+        "source=springboot",
+        "source=eap7",
+        "source=eap",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=cloud-readiness",
+        "category=local-credential",
+        "password",
+        "security",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "configuration-management-0200": {
+      "id": "configuration-management-0200",
+      "description": "Application properties file detected",
+      "title": "Application properties file detected",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Application Properties File",
+        "tag=Application properties file detected"
+      ]
+    },
+    "configuration-management-0300": {
+      "id": "configuration-management-0300",
+      "description": "Spring datasource properties detected",
+      "title": "Spring datasource properties detected",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Properties",
+        "tag=Spring datasource properties detected"
+      ]
+    },
+    "configuration-management-0400": {
+      "id": "configuration-management-0400",
+      "description": "Spring logging properties detected",
+      "title": "Spring logging properties detected",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Properties",
+        "tag=Spring logging properties detected"
+      ]
+    },
+    "configuration-management-0500": {
+      "id": "configuration-management-0500",
+      "description": "Spring configuration properties annotation detected",
+      "title": "Spring configuration properties annotation detected",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Properties",
+        "tag=Spring configuration properties annotation detected"
+      ]
+    },
+    "configuration-management-technology-usage-0200": {
+      "id": "configuration-management-technology-usage-0200",
+      "description": "",
+      "title": "Application Properties File",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Application Properties File",
+        "tag=Configuration Management=Application Properties File",
+        "tag=Embedded=Application Properties File"
+      ]
+    },
+    "configuration-management-technology-usage-0300": {
+      "id": "configuration-management-technology-usage-0300",
+      "description": "",
+      "title": "Spring Properties",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Spring Properties",
+        "tag=Configuration Management=Spring Properties",
+        "tag=Embedded=Spring Properties"
+      ]
+    },
+    "database-03000": {
+      "id": "database-03000",
+      "description": "",
+      "title": "Embedded Spring Data JPA",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Data JPA",
+        "tag=Embedded Spring Data JPA"
+      ]
+    },
+    "database-reliability-01000": {
+      "id": "database-reliability-01000",
+      "description": "To migrate a Java application that uses a database to Azure, we recommend reviewing your architecture for cloud readiness and resilience. \nThe following best practices will help improve reliability and avoid common pitfalls:\n\n* **Review and configure all timeout settings** (e.g., connection, socket, and transaction timeouts) based on real-world load and runtime behavior. Avoid hardcoding fixed values without load testing or telemetry.\n* **Avoid infinite or excessively long timeouts.** Instead, favor \"fail fast\" patterns with proper error handling and retries where appropriate.\n* **Lower default transaction timeouts,** especially for frameworks using JTA or other global transaction coordinators, to prevent long blocking under failure or overload conditions.\n* **Implement exponential backoff** in client retry logic instead of fixed retry intervals. This helps reduce pressure on the system during partial outages and speeds up recovery by minimizing cascading retry storms.\n* **Do not assume the database will always be available.** Cloud environments are inherently distributed and failure-prone. Design your application for transient failures, throttling, and restarts.\n\nConsider re-evaluating assumptions in your database interaction layer to ensure your application behaves reliably under cloud-native environments.",
+      "title": "Consider database reliability when migrating to Azure",
+      "severity": "optional",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/sql/connect/jdbc/understand-timeouts",
+          "title": "Understanding timeout properties in the JDBC driver"
+        },
+        {
+          "url": "https://learn.microsoft.com/sql/connect/jdbc/setting-the-connection-properties",
+          "title": "Setting the connection properties"
+        },
+        {
+          "url": "https://learn.microsoft.com/sql/connect/jdbc/managing-transaction-size",
+          "title": "Managing transaction size"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/architecture/patterns/retry",
+          "title": "Retry pattern"
+        },
+        {
+          "url": "https://www.learntocodetogether.com/retry-exponential-back-off/",
+          "title": "Implementing retries with exponential backoff"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/architecture/best-practices/transient-faults",
+          "title": "Transient fault handling"
+        }
+      ],
+      "labels": [
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "source",
+        "domain=cloud-readiness",
+        "category=database-migration",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "discover-java-files": {
+      "id": "discover-java-files",
+      "description": "",
+      "title": "Java source files",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Java Source"
+      ]
+    },
+    "discover-maven-xml": {
+      "id": "discover-maven-xml",
+      "description": "",
+      "title": "Maven XML file",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Maven XML"
+      ]
+    },
+    "discover-properties-file": {
+      "id": "discover-properties-file",
+      "description": "",
+      "title": "Properties file",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Properties"
+      ]
+    },
+    "dockerfile-00000": {
+      "id": "dockerfile-00000",
+      "description": "No Dockerfile was found in the project. This suggests the application may not yet be containerized. \nConsider creating a Dockerfile to enable container-based replatforming to Azure services such as Azure Container Apps or AKS.",
+      "title": "No Dockerfile found",
+      "severity": "mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://www.baeldung.com/java-dockerize-app",
+          "title": "Dockerizing a Java Application"
+        }
+      ],
+      "labels": [
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "capability=containerization",
+        "source",
+        "domain=cloud-readiness",
+        "category=containerization",
+        "containerization",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "embedded-framework-08200": {
+      "id": "embedded-framework-08200",
+      "description": "The application embeds a Spring DI library.",
+      "title": "Embedded framework - Spring DI",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring DI",
+        "tag=Embedded framework - Spring DI"
+      ]
+    },
+    "embedded-framework-08400": {
+      "id": "embedded-framework-08400",
+      "description": "The application embeds the Spring Web framework.",
+      "title": "Embedded framework - Spring Web",
+      "severity": "potential",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Web",
+        "tag=Embedded framework - Spring Web"
+      ]
+    },
+    "hardcoded-urls-00001": {
+      "id": "hardcoded-urls-00001",
+      "description": "This patterns verifies in source code and configuration files the presence of hardcoded URLs using the HTTP protocol (HTTP/HTTPS). This URL would need to be replaced by the new resource's URL during the Cloud migration, if any change occured.",
+      "title": "Avoid using hardcoded URLs (HTTP protocol) in source code",
+      "severity": "optional",
+      "effort": 3,
+      "labels": [
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "target=azure-appservice",
+        "source",
+        "domain=cloud-readiness",
+        "category=remote-communication",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "localhost-00004": {
+      "id": "localhost-00004",
+      "description": "The app is trying to use localhost, please try to migrate the resource to cloud",
+      "title": "Localhost Usage",
+      "severity": "optional",
+      "effort": 7,
+      "labels": [
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "target=azure-appservice",
+        "capability=containerization",
+        "source",
+        "domain=cloud-readiness",
+        "category=local-resource-access",
+        "localhost",
+        "containerization",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "localhost-jdbc-00002": {
+      "id": "localhost-jdbc-00002",
+      "description": "The app is trying to access local resource by JDBC, please try to migrate the resource to cloud",
+      "title": "Local JDBC Calls",
+      "severity": "mandatory",
+      "effort": 7,
+      "labels": [
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "target=azure-appservice",
+        "capability=containerization",
+        "source",
+        "domain=cloud-readiness",
+        "category=local-resource-access",
+        "localhost",
+        "containerization",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "mvc-01220": {
+      "id": "mvc-01220",
+      "description": "",
+      "title": "Embedded framework - Spring MVC",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Embedded framework - Spring MVC",
+        "tag=Spring MVC"
+      ]
+    },
+    "non-xml-technology-usage-20000": {
+      "id": "non-xml-technology-usage-20000",
+      "description": "",
+      "title": "Properties",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Properties",
+        "tag=Embedded=Properties",
+        "tag=Other=Properties"
+      ]
+    },
+    "security-03600": {
+      "id": "security-03600",
+      "description": "",
+      "title": "Embedded framework - Spring Security",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Spring Security",
+        "tag=Embedded framework - Spring Security"
+      ]
+    },
+    "spring-boot-to-azure-port-01000": {
+      "id": "spring-boot-to-azure-port-01000",
+      "description": "The application is setting the server port. To migrate a Java application that sets the server port to Azure Container Apps:\n\n * **Azure Container Apps allows you to expose port according to your Azure Container Apps resource configuration. For instance, a Spring Boot application listens to port of 8080 by default, but it can be set with server.port or environment variable SERVER_PORT as you need.",
+      "title": "Server port configuration found",
+      "severity": "potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-azure-container-apps#identify-any-clients-relying-on-a-non-standard-port",
+          "title": "Identify any clients relying on a non-standard port"
+        }
+      ],
+      "labels": [
+        "source=springboot",
+        "target=azure-aks",
+        "target=azure-appservice",
+        "target=azure-container-apps",
+        "domain=cloud-readiness",
+        "category=spring-migration",
+        "port",
+        "server port",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-boot-to-azure-restricted-config-01000": {
+      "id": "spring-boot-to-azure-restricted-config-01000",
+      "description": "The application uses restricted configurations for Azure Container Apps.\n These properties can be automatically injected into your application environment by Azure Container Apps to access managed Config Server and managed Eureka Server.\n Please remove them from your application, including configuration files, config server files, command line parameters, Java system attributes, and environment variables.\n\n If configured in **configuration files**: they will be ignored and overrided by Azure Container Apps.\n \n If configured in **Config Server files**, **command line parameters**, **Java system attribute**, **environment variable**: they need to be removed or you might experience conflicts and unexpected behavior.",
+      "title": "Restricted configurations found",
+      "severity": "potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-cloud-to-azure-container-apps#remove-restricted-configurations",
+          "title": "Migrate Spring Boot applications to Azure Container Apps - Remove restricted configurations"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/container-apps/java-config-server?tabs=azure-cli",
+          "title": "Connect to a managed Config Server for Spring in Azure Container Apps"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/container-apps/java-eureka-server?tabs=azure-cli",
+          "title": "Connect to a managed Eureka Server for Spring in Azure Container Apps"
+        }
+      ],
+      "labels": [
+        "target=azure-container-apps",
+        "source=springboot",
+        "domain=cloud-readiness",
+        "category=spring-migration",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-boot-to-azure-spring-boot-version-01000": {
+      "id": "spring-boot-to-azure-spring-boot-version-01000",
+      "description": "The application is using the low version of Spring Boot. \nWith the officially supported new versions from Spring, you can get the best experience. Here are some steps you can take to update your application to the latest version of Spring Boot:\n\n* Choose a **supported Spring Boot version**: Check out Spring Boot Support Versions, determine the most suitable supported Spring Boot version.\\n\\n\n\n* **Update Spring Boot version**: Update the Spring Boot version of your application. There are automated tools like Rewrite to help you with the migration.\n\n* **Address code compatibility**: Review your application's codebase for any potential compatibility issues with the target Spring Boot version. Update deprecated APIs or features, address any language or library changes, and ensure that your code follows best practices and standards.\n\n* **Test thoroughly**: Execute a comprehensive testing process to verify the compatibility and functionality of your application with the new Spring Boot version. Perform unit tests, integration tests, and system tests to validate that all components and dependencies work as expected.\"",
+      "title": "Spring Boot version is low",
+      "severity": "mandatory",
+      "effort": 5,
+      "links": [
+        {
+          "url": "https://learn.microsoft.com/azure/developer/java/migration/migrate-spring-boot-to-azure-container-apps",
+          "title": "Migrate Spring Boot applications to Azure Container Apps"
+        },
+        {
+          "url": "https://learn.microsoft.com/azure/container-apps/java-microservice-get-started?tabs=azure-cli",
+          "title": "Launch your first Java microservice application with managed Java components in Azure Container Apps"
+        },
+        {
+          "url": "https://spring.io/projects/spring-boot/#support",
+          "title": "Spring Boot Supported Versions"
+        },
+        {
+          "url": "https://github.com/spring-projects/spring-boot/wiki/Supported-Versions",
+          "title": "Spring Boot Support Policy"
+        }
+      ],
+      "labels": [
+        "source=springboot",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "spring-framework-version-01000": {
+      "id": "spring-framework-version-01000",
+      "description": "Your application is using the Spring Framework version out of support. \nUpgrading to a supported version ensures better performance, security, and compatibility with modern tools.\n  1. Pick a Supported Version: Review the Spring Framework support policy and choose an actively supported version.\n  2. Update Your Project: Change the Spring Framework version in your pom.xml or build.gradle.\n  3. Fix Compatibility Issues: Update deprecated code, replace removed features, and ensure dependencies are compatible with the new Spring Framework version.\n  4. Thoroughly Test: Run unit, integration, and end-to-end tests to make sure everything still works after the upgrade.",
+      "title": "Spring Framework version out of support",
+      "severity": "mandatory",
+      "effort": 3,
+      "links": [
+        {
+          "url": "https://spring.io/projects/spring-framework#support",
+          "title": "Spring Framework Supported Versions"
+        },
+        {
+          "url": "https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-Versions",
+          "title": "Spring Framework Support Policy"
+        }
+      ],
+      "labels": [
+        "source=spring",
+        "target=azure-appservice",
+        "target=azure-aks",
+        "target=azure-container-apps",
+        "domain=java-upgrade",
+        "category=framework-upgrade",
+        "version",
+        "os=windows",
+        "os=linux"
+      ]
+    },
+    "technology-usage-3rd-party-spring-03001-0": {
+      "id": "technology-usage-3rd-party-spring-03001-0",
+      "description": "",
+      "title": "Spring Boot Configuration",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Spring Boot Configuration",
+        "tag=Embedded=Spring Boot Configuration",
+        "tag=Configuration Management=Spring Boot Configuration"
+      ]
+    },
+    "technology-usage-3rd-party-spring-03001-1": {
+      "id": "technology-usage-3rd-party-spring-03001-1",
+      "description": "",
+      "title": "Spring Boot Auto-configuration",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Spring Boot Auto-configuration",
+        "tag=Embedded=Spring Boot Auto-configuration",
+        "tag=Configuration Management=Spring Boot Auto-configuration"
+      ]
+    },
+    "technology-usage-3rd-party-spring-03001-2": {
+      "id": "technology-usage-3rd-party-spring-03001-2",
+      "description": "",
+      "title": "Spring Boot Component Scan",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Configuration Management=Spring Boot Component Scan",
+        "tag=Sustain=Spring Boot Component Scan",
+        "tag=Embedded=Spring Boot Component Scan"
+      ]
+    },
+    "technology-usage-database-01200": {
+      "id": "technology-usage-database-01200",
+      "description": "",
+      "title": "JPA Queries",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Persistence=JPA named queries",
+        "tag=Java EE=JPA named queries",
+        "tag=Store=JPA named queries"
+      ]
+    },
+    "technology-usage-database-03100": {
+      "id": "technology-usage-database-03100",
+      "description": "",
+      "title": "Spring Data JPA",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Store=Spring Data JPA",
+        "tag=Persistence=Spring Data JPA",
+        "tag=Embedded=Spring Data JPA"
+      ]
+    },
+    "technology-usage-embedded-framework-08200": {
+      "id": "technology-usage-embedded-framework-08200",
+      "description": "",
+      "title": "Spring DI",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Execute=Spring DI",
+        "tag=Embedded=Spring DI",
+        "tag=Inversion of Control=Spring DI"
+      ]
+    },
+    "technology-usage-embedded-framework-08400": {
+      "id": "technology-usage-embedded-framework-08400",
+      "description": "",
+      "title": "Spring Web",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Web=Spring Web",
+        "tag=Embedded=Spring Web",
+        "tag=View=Spring Web"
+      ]
+    },
+    "technology-usage-mvc-01200": {
+      "id": "technology-usage-mvc-01200",
+      "description": "",
+      "title": "Spring MVC",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=View=Spring MVC",
+        "tag=Embedded=Spring MVC",
+        "tag=MVC=Spring MVC"
+      ]
+    },
+    "technology-usage-security-01100": {
+      "id": "technology-usage-security-01100",
+      "description": "",
+      "title": "Spring Security",
+      "severity": "information",
+      "effort": 0,
+      "labels": [
+        "konveyor.io/include=always",
+        "discovery",
+        "tag=Sustain=Spring Security",
+        "tag=Security=Spring Security",
+        "tag=Embedded=Spring Security"
+      ]
+    }
+  },
+  "security": []
+}

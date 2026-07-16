@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+<!-- Student Sidebar -->
+<div th:fragment="student-sidebar">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h5>Student Portal</h5>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a th:href="@{/student/dashboard}" class="sidebar-link">Dashboard</a></li>
+            <li><a th:href="@{/student/profile}" class="sidebar-link">Profile</a></li>
+            <li><a th:href="@{/student/marks}" class="sidebar-link">Marks</a></li>
+            <li><a th:href="@{/student/attendance}" class="sidebar-link">Attendance</a></li>
+            <li><a th:href="@{/student/activities}" class="sidebar-link">Activities</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- Faculty Sidebar -->
+<div th:fragment="faculty-sidebar">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h5>Faculty Portal</h5>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a th:href="@{/faculty/dashboard}" class="sidebar-link">Dashboard</a></li>
+            <li><a th:href="@{/faculty/students}" class="sidebar-link">Students</a></li>
+            <li><a th:href="@{/faculty/marks/manage}" class="sidebar-link">Manage Marks</a></li>
+            <li><a th:href="@{/faculty/attendance/manage}" class="sidebar-link">Manage Attendance</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- HOD Sidebar -->
+<div th:fragment="hod-sidebar">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h5>HOD Portal</h5>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a th:href="@{/hod/dashboard}" class="sidebar-link">Dashboard</a></li>
+            <li><a th:href="@{/hod/students}" class="sidebar-link">Department Students</a></li>
+            <li><a th:href="@{/hod/reports}" class="sidebar-link">Reports</a></li>
+        </ul>
+    </div>
+</div>
+
+<!-- Admin Sidebar -->
+<div th:fragment="admin-sidebar">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h5>Admin Portal</h5>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a th:href="@{/admin/dashboard}" class="sidebar-link">Dashboard</a></li>
+            <li><a th:href="@{/admin/students}" class="sidebar-link">Manage Students</a></li>
+            <li><a th:href="@{/admin/faculty}" class="sidebar-link">Manage Faculty</a></li>
+            <li><a th:href="@{/admin/users}" class="sidebar-link">Manage Users</a></li>
+            <li><a th:href="@{/admin/reports}" class="sidebar-link">Reports</a></li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Students - Class Vault</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3 col-lg-2">
+            <div th:replace="fragments/sidebar :: hod-sidebar"></div>
+        </div>
+
+        <div class="col-md-9 col-lg-10 main-content">
+            <div class="container-fluid py-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1>Department Students</h1>
+                    <a th:href="@{/hod/dashboard}" class="btn btn-outline-secondary">Back to Dashboard</a>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <form method="get" class="row g-3">
+                            <div class="col-md-8">
+                                <input type="text" class="form-control" name="search"
+                                       th:value="${search}" placeholder="Search students by name...">
+                            </div>
+                            <div class="col-md-2">
+                                <button type="submit" class="btn btn-primary w-100">Search</button>
+                            </div>
+                            <div class="col-md-2">
+                                <a th:href="@{/hod/students}" class="btn btn-outline-secondary w-100">Clear</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Students Table -->
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">
+                            Students in <span th:text="${department}">Department</span>
+                            <span class="badge bg-primary ms-2" th:text="${students.size()}">0</span>
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div th:if="${students != null and !students.empty}">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead>
+                                    <tr>
+                                        <th>Student ID</th>
+                                        <th>Name</th>
+                                        <th>Class</th>
+                                        <th>Year</th>
+                                        <th>Course</th>
+                                        <th>Email</th>
+                                        <th>Contact</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                    </thead>
+                                    <tbody>
+                                    <tr th:each="student : ${students}">
+                                        <td th:text="${student.id}">ID</td>
+                                        <td th:text="${student.name}">Name</td>
+                                        <td th:text="${student.className}">Class</td>
+                                        <td th:text="${student.year}">Year</td>
+                                        <td th:text="${student.course}">Course</td>
+                                        <td th:text="${student.email}">Email</td>
+                                        <td th:text="${student.contact}">Contact</td>
+                                        <td>
+                                            <div class="btn-group">
+                                                <a th:href="@{/hod/student/{id}(id=${student.id})}"
+                                                   class="btn btn-sm btn-outline-primary me-2" title="View Details">
+                                                    <i class="fas fa-eye"></i> View
+                                                </a>
+                                                <button type="button" class="btn btn-sm btn-outline-info me-2"
+                                                        th:onclick="'viewMarks(' + ${student.id} + ')'"
+                                                        title="View Marks">
+                                                    <i class="fas fa-chart-bar"></i> Marks
+                                                </button>
+                                                <button type="button" class="btn btn-sm btn-outline-secondary"
+                                                        th:onclick="'viewAttendance(' + ${student.id} + ')'"
+                                                        title="View Attendance">
+                                                    <i class="fas fa-calendar-check"></i> Attendance
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div th:if="${students == null or students.empty}" class="text-center py-4">
+                            <i class="fas fa-users fa-3x text-muted mb-3"></i>
+                            <p class="text-muted" th:if="${search}">No students found matching your search.</p>
+                            <p class="text-muted" th:unless="${search}">No students found in this department.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Marks Modal -->
+<div class="modal fade" id="marksModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Student Marks</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="marksContent">
+                    <!-- Marks will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Attendance Modal -->
+<div class="modal fade" id="attendanceModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Student Attendance</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="attendanceContent">
+                    <!-- Attendance will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script>
+<script>
+    // Functions to handle marks and attendance viewing
+    function viewMarks(studentId) {
+        fetch(`/hod/api/student/${studentId}/marks`)
+            .then(response => response.json())
+            .then(data => {
+                const marksContent = document.getElementById('marksContent');
+                if (data && data.length > 0) {
+                    let html = '<div class="table-responsive"><table class="table">';
+                    html += '<thead><tr><th>Subject</th><th>Semester</th><th>Marks</th></tr></thead><tbody>';
+                    data.forEach(mark => {
+                        html += `<tr>
+                            <td>${mark.subject}</td>
+                            <td>${mark.semester}</td>
+                            <td>${mark.marks}</td>
+                        </tr>`;
+                    });
+                    html += '</tbody></table></div>';
+                    marksContent.innerHTML = html;
+                } else {
+                    marksContent.innerHTML = '<div class="alert alert-info">No marks available for this student.</div>';
+                }
+                const marksModal = new bootstrap.Modal(document.getElementById('marksModal'));
+                marksModal.show();
+            })
+            .catch(error => {
+                console.error('Error fetching marks:', error);
+                const marksContent = document.getElementById('marksContent');
+                marksContent.innerHTML = '<div class="alert alert-danger">Error loading marks data.</div>';
+            });
+    }
+
+    function viewAttendance(studentId) {
+        fetch(`/hod/api/student/${studentId}/attendance`)
+            .then(response => response.json())
+            .then(data => {
+                const attendanceContent = document.getElementById('attendanceContent');
+                if (data && data.length > 0) {
+                    let html = '<div class="table-responsive"><table class="table">';
+                    html += '<thead><tr><th>Subject</th><th>Semester</th><th>Percentage</th></tr></thead><tbody>';
+                    data.forEach(attendance => {
+                        html += `<tr>
+                            <td>${attendance.subject}</td>
+                            <td>${attendance.semester}</td>
+                            <td>${attendance.percentage}%</td>
+                        </tr>`;
+                    });
+                    html += '</tbody></table></div>';
+                    attendanceContent.innerHTML = html;
+                } else {
+                    attendanceContent.innerHTML = '<div class="alert alert-info">No attendance records available for this student.</div>';
+                }
+                const attendanceModal = new bootstrap.Modal(document.getElementById('attendanceModal'));
+                attendanceModal.show();
+            })
+            .catch(error => {
+                console.error('Error fetching attendance:', error);
+                const attendanceContent = document.getElementById('attendanceContent');
+                attendanceContent.innerHTML = '<div class="alert alert-danger">Error loading attendance data.</div>';
+            });
+    }
+</script>
+</body>
+</html>

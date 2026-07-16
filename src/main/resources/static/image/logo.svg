@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="300" height="300">
+  <!-- Background -->
+  <rect width="768" height="768" fill="#E8DED0"/>
+  
+  <!-- Shield -->
+  <path d="M 183 230 L 383 145 L 583 230 L 583 420 Q 383 545 383 545 Q 183 420 183 420 Z" fill="none" stroke="#001F3F" stroke-width="24" stroke-linejoin="round"/>
+  
+  <!-- Circle/Wheel outer ring -->
+  <circle cx="383" cy="340" r="120" fill="none" stroke="#001F3F" stroke-width="20"/>
+  
+  <!-- Circle/Wheel middle ring -->
+  <circle cx="383" cy="340" r="85" fill="none" stroke="#001F3F" stroke-width="18"/>
+  
+  <!-- Center circle -->
+  <circle cx="383" cy="340" r="35" fill="#001F3F"/>
+  
+  <!-- Spokes (wheel segments) -->
+  <line x1="383" y1="255" x2="383" y2="305" stroke="#001F3F" stroke-width="16"/>
+  <line x1="383" y1="375" x2="383" y2="425" stroke="#001F3F" stroke-width="16"/>
+  <line x1="298" y1="340" x2="348" y2="340" stroke="#001F3F" stroke-width="16"/>
+  <line x1="418" y1="340" x2="468" y2="340" stroke="#001F3F" stroke-width="16"/>
+  <line x1="318" y1="275" x2="355" y2="312" stroke="#001F3F" stroke-width="16"/>
+  <line x1="411" y1="368" x2="448" y2="405" stroke="#001F3F" stroke-width="16"/>
+  <line x1="448" y1="275" x2="411" y2="312" stroke="#001F3F" stroke-width="16"/>
+  <line x1="355" y1="368" x2="318" y2="405" stroke="#001F3F" stroke-width="16"/>
+  
+  <!-- Text: CLASS VAULT -->
+  <text x="383" y="500" font-family="Georgia, serif" font-size="80" font-weight="bold" text-anchor="middle" fill="#001F3F" letter-spacing="8">CLASS</text>
+  <text x="383" y="600" font-family="Georgia, serif" font-size="80" font-weight="bold" text-anchor="middle" fill="#001F3F" letter-spacing="8">VAULT</text>
+</svg>

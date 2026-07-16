@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Class Vault</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link th:href="@{/css/style.css}" rel="stylesheet">
+</head>
+<body>
+<div th:replace="fragments/header :: header"></div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3 col-lg-2">
+            <div th:replace="fragments/sidebar :: student-sidebar"></div>
+        </div>
+
+        <div class="col-md-9 col-lg-10 main-content">
+            <div class="container-fluid py-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1>Student Profile</h1>
+                    <a th:href="@{/student/dashboard}" class="btn btn-outline-secondary">Back to Dashboard</a>
+                </div>
+
+                <!-- Alert Messages -->
+                <div th:if="${success}" class="alert alert-success alert-dismissible fade show" role="alert">
+                    <span th:text="${success}"></span>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+                <div th:if="${error}" class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <span th:text="${error}"></span>
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+
+                <div class="row">
+                    <!-- Personal Information -->
+                    <div class="col-md-8">
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">Personal Information</h5>
+                            </div>
+                            <div class="card-body">
+                                <form th:action="@{/student/profile/update}" method="post" th:object="${student}">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="name" class="form-label">Full Name *</label>
+                                                <input type="text" class="form-control" id="name"
+                                                       th:field="*{name}" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="dob" class="form-label">Date of Birth</label>
+                                                <input type="date" class="form-control" id="dob"
+                                                       th:field="*{dob}">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="email" class="form-label">Email Address *</label>
+                                                <input type="email" class="form-control" id="email"
+                                                       th:field="*{email}" required>
+                                                <div class="form-text">We'll never share your email with anyone else.</div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="contact" class="form-label">Contact Number *</label>
+                                                <input type="tel" class="form-control" id="contact"
+                                                       th:field="*{contact}" required>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="year" class="form-label">Academic Year *</label>
+                                                <select class="form-select" id="year" th:field="*{year}" required>
+                                                    <option value="">Select Year</option>
+                                                    <option value="First Year">First Year</option>
+                                                    <option value="Second Year">Second Year</option>
+                                                    <option value="Third Year">Third Year</option>
+                                                    <option value="Fourth Year">Fourth Year</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label for="course" class="form-label">Course/Program *</label>
+                                                <input type="text" class="form-control" id="course"
+                                                       th:field="*{course}" required>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label class="form-label">Class/Section</label>
+                                                <input type="text" class="form-control"
+                                                       th:value="*{className}" readonly>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label class="form-label">Department</label>
+                                                <input type="text" class="form-control"
+                                                       th:value="*{department}" readonly>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label class="form-label">Username</label>
+                                                <input type="text" class="form-control"
+                                                       th:value="${student.user.username}" readonly>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="mb-3">
+                                                <label class="form-label">Student ID</label>
+                                                <input type="text" class="form-control"
+                                                       th:value="*{id}" readonly>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                        <button type="submit" class="btn btn-primary">Update Profile</button>
+                                        <button type="reset" class="btn btn-outline-secondary">Reset Changes</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Academic Information -->
+                        <div class="card mt-4">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">Academic Information</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="academic-info">
+                                            <p><strong>Student ID:</strong> <span th:text="${student.id}">-</span></p>
+                                            <p><strong>Department:</strong> <span th:text="${student.department}">-</span></p>
+                                            <p><strong>Class/Section:</strong> <span th:text="${student.className}">-</span></p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="academic-info">
+                                            <p><strong>Academic Year:</strong> <span th:text="${student.year}">-</span></p>
+                                            <p><strong>Course:</strong> <span th:text="${student.course}">-</span></p>
+                                            <p><strong>Username:</strong> <span th:text="${student.user.username}">-</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Resume Management & Quick Stats -->
+                    <div class="col-md-4">
+                        <!-- Profile Picture Placeholder -->
+                        <div class="card mb-4">
+                            <div class="card-body text-center">
+                                <div class="profile-picture mb-3">
+                                    <img th:if="${student.photoFileId != null}"
+                                         th:src="@{'/uploads/photos/' + ${student.photoFileId}}"
+                                         alt="Profile Photo" class="rounded-circle" style="width:120px;height:120px;object-fit:cover;"/>
+                                    <i th:if="${student.photoFileId == null}" class="fas fa-user-circle fa-6x text-muted"></i>
+                                </div>
+                                <h5 th:text="${student.name}">Student Name</h5>
+                                <p class="text-muted" th:text="${student.course}">Course</p>
+                                <p class="text-muted" th:text="${student.department}">Department</p>
+
+                                <form th:action="@{/student/photo/upload}" method="post" enctype="multipart/form-data" class="mt-2">
+                                    <div class="mb-2">
+                                        <input type="file" name="photo" accept="image/*" required class="form-control form-control-sm" />
+                                    </div>
+                                    <button type="submit" class="btn btn-outline-primary btn-sm">
+                                        <i class="fas fa-camera me-1"></i>Update Photo
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Resume Management -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">Resume Management</h5>
+                            </div>
+                            <div class="card-body">
+                                <div th:if="${student.resumeFileId != null}" class="alert alert-success">
+                                    <i class="fas fa-check-circle me-2"></i>
+                                    <strong>Resume Uploaded Successfully</strong>
+                                    <p class="mb-0 mt-1 small">Your resume is available for faculty and HOD review.</p>
+                                </div>
+                                <div th:if="${student.resumeFileId == null}" class="alert alert-warning">
+                                    <i class="fas fa-exclamation-triangle me-2"></i>
+                                    <strong>No Resume Uploaded</strong>
+                                    <p class="mb-0 mt-1 small">Upload your resume to complete your profile.</p>
+                                </div>
+
+                                <form th:action="@{/student/resume/upload}" method="post" enctype="multipart/form-data" class="mt-3">
+                                    <div class="mb-3">
+                                        <label for="resume" class="form-label">Upload Resume</label>
+                                        <input type="file" class="form-control" id="resume" name="resume"
+                                               accept=".pdf,.doc,.docx" required>
+                                        <div class="form-text">
+                                            Supported formats: PDF, DOC, DOCX (Max 10MB)
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-success w-100">
+                                        <i class="fas fa-upload me-1"></i>Upload Resume
+                                    </button>
+                                </form>
+
+                                <div th:if="${student.resumeFileId != null}" class="mt-3">
+                                    <div class="d-grid gap-2">
+                                        <a th:href="@{/student/resume/view}" class="btn btn-outline-primary" target="_blank">
+                                            <i class="fas fa-eye me-1"></i>View Resume
+                                        </a>
+                                        <a th:href="@{/student/resume/download}" class="btn btn-outline-secondary">
+                                            <i class="fas fa-download me-1"></i>Download Resume
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile Completion -->
+                        <div class="card mt-4">
+                            <div class="card-header">
+                                <h5 class="card-title mb-0">Profile Completion</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="progress mb-3" style="height: 20px;">
+                                    <div class="progress-bar" role="progressbar"
+                                         th:style="'width: ' + ${profileCompletion} + '%;'"
+                                         th:attr="aria-valuenow=${profileCompletion}"
+                                         aria-valuemin="0" aria-valuemax="100">
+                                        <span th:text="${profileCompletion} + '%'">0%</span>
+                                    </div>
+                                </div>
+                                <div class="profile-checklist">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox"
+                                               th:checked="${student.name != null and student.name != ''}" disabled>
+                                        <label class="form-check-label">Personal Information</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox"
+                                               th:checked="${student.email != null and student.email != ''}" disabled>
+                                        <label class="form-check-label">Contact Details</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox"
+                                               th:checked="${student.year != null and student.year != ''}" disabled>
+                                        <label class="form-check-label">Academic Information</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox"
+                                               th:checked="${student.resumeFileId != null}" disabled>
+                                        <label class="form-check-label">Resume Uploaded</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div th:replace="fragments/footer :: footer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script>
+<script th:src="@{/js/student.js}"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // File validation for resume upload
+        const resumeInput = document.getElementById('resume');
+        if (resumeInput) {
+            resumeInput.addEventListener('change', function() {
+                const file = this.files[0];
+                if (file) {
+                    // Check file type
+                    const allowedTypes = ['application/pdf', 'application/msword',
+                                        'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+                    if (!allowedTypes.includes(file.type)) {
+                        alert('Please select a PDF or Word document only.');
+                        this.value = '';
+                        return;
+                    }
+
+                    // Check file size (10MB limit)
+                    if (file.size > 10 * 1024 * 1024) {
+                        alert('File size must be less than 10MB.');
+                        this.value = '';
+                        return;
+                    }
+
+                    // Show file name
+                    console.log('Selected file:', file.name);
+                }
+            });
+        }
+
+        // Form validation
+        const profileForm = document.querySelector('form[th\\:action*="/profile/update"]');
+        if (profileForm) {
+            profileForm.addEventListener('submit', function(e) {
+                const email = document.getElementById('email');
+                const contact = document.getElementById('contact');
+
+                // Email validation
+                if (email.value && !isValidEmail(email.value)) {
+                    e.preventDefault();
+                    showValidationError(email, 'Please enter a valid email address.');
+                    return;
+                }
+
+                // Phone validation
+                if (contact.value && !isValidPhone(contact.value)) {
+                    e.preventDefault();
+                    showValidationError(contact, 'Please enter a valid contact number.');
+                    return;
+                }
+            });
+        }
+
+        // Utility functions
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function isValidPhone(phone) {
+            const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
+            return phoneRegex.test(phone.replace(/[\s\-\(\)]/g, ''));
+        }
+
+        function showValidationError(field, message) {
+            // Remove existing error
+            const existingError = field.parentNode.querySelector('.invalid-feedback');
+            if (existingError) {
+                existingError.remove();
+            }
+            field.classList.remove('is-invalid');
+
+            // Add new error
+            field.classList.add('is-invalid');
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'invalid-feedback';
+            errorDiv.textContent = message;
+            field.parentNode.appendChild(errorDiv);
+
+            field.focus();
+        }
+
+        // Remove validation errors on input
+        const inputs = document.querySelectorAll('input, select');
+        inputs.forEach(input => {
+            input.addEventListener('input', function() {
+                this.classList.remove('is-invalid');
+                const errorDiv = this.parentNode.querySelector('.invalid-feedback');
+                if (errorDiv) {
+                    errorDiv.remove();
+                }
+            });
+        });
+
+        // Calculate age from DOB
+        const dobInput = document.getElementById('dob');
+        if (dobInput) {
+            dobInput.addEventListener('change', function() {
+                if (this.value) {
+                    const birthDate = new Date(this.value);
+                    const today = new Date();
+                    let age = today.getFullYear() - birthDate.getFullYear();
+                    const monthDiff = today.getMonth() - birthDate.getMonth();
+
+                    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+                        age--;
+                    }
+
+                    console.log('Age calculated:', age);
+                }
+            });
+        }
+    });
+</script>
+</body>
+</html>
