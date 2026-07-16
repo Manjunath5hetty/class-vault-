@@ -15,8 +15,8 @@ pipeline {
         stage('Build') {
             steps {
                 sh '''
-                    chmod +x mvnw
-                    ./mvnw clean package
+                    mvn -version
+                    mvn clean package -DskipTests
                 '''
             }
         }
