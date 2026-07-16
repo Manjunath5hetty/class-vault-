@@ -12,10 +12,10 @@ pipeline {
             }
         }
 
-        stage('Build') {
+         stage('Build') {
             steps {
-                bat 'mvn clean package'
-            }
-        }
+              sh './mvnw clean package'
+          }
+       }
     }
 }
